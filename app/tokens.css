@@ -1,0 +1,90 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-cream-50: #FBF5E6;
+  --primitive-color-cream-100: #F5EAD0;
+  --primitive-color-cream-200: #ECDBB4;
+  --primitive-color-cream-300: #DFC793;
+  --primitive-color-teal-300: #77A8A3;
+  --primitive-color-teal-500: #2F6E6B;
+  --primitive-color-teal-700: #1E4B49;
+  --primitive-color-teal-900: #152F2E;
+  --primitive-color-mustard-300: #F0C868;
+  --primitive-color-mustard-400: #E8B23A;
+  --primitive-color-mustard-500: #D9A028;
+  --primitive-color-mustard-700: #9C7013;
+  --primitive-color-terracotta-300: #E39672;
+  --primitive-color-terracotta-400: #D97C51;
+  --primitive-color-terracotta-500: #C1512F;
+  --primitive-color-terracotta-700: #8A3A20;
+  --primitive-color-ink-700: #3C4F49;
+  --primitive-color-ink-900: #20302B;
+  --primitive-font-display: var(--font-anton), 'Anton', 'Arial Narrow', sans-serif;
+  --primitive-font-body: var(--font-work-sans), 'Work Sans', system-ui, sans-serif;
+  --primitive-font-label: var(--font-space-mono), 'Space Mono', monospace;
+  --primitive-motion-duration-micro: 180ms;
+  --primitive-motion-duration-base: 320ms;
+  --primitive-motion-duration-reveal: 0.9s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-postcard: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --primitive-tracking-display: 0.01em;
+  --primitive-tracking-label: 0.22em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #F5EAD0;
+  --foreground: #20302B;
+  --card: #FBF5E6;
+  --card-foreground: #20302B;
+  --popover: #FBF5E6;
+  --popover-foreground: #20302B;
+  --primary: #C1512F;
+  --primary-foreground: #FBF5E6;
+  --secondary: #2F6E6B;
+  --secondary-foreground: #FBF5E6;
+  --muted: #ECDBB4;
+  --muted-foreground: #1E4B49;
+  --accent: #E8B23A;
+  --accent-foreground: #20302B;
+  --destructive: #8A3A20;
+  --border: #1E4B49;
+  --input: #DFC793;
+  --ring: #C1512F;
+  --radius: 0.375rem;
+  --teal: #2F6E6B;
+  --teal-deep: #152F2E;
+  --mustard: #E8B23A;
+  --terracotta: #C1512F;
+  --surface-line: #1E4B49;
+  --type-display: var(--font-anton), 'Anton', 'Arial Narrow', sans-serif;
+  --type-body: var(--font-work-sans), 'Work Sans', system-ui, sans-serif;
+  --type-label: var(--font-space-mono), 'Space Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-postcard: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-micro: 180ms;
+  --duration-base: 320ms;
+  --duration-reveal: 0.9s;
+  --tracking-display: 0.01em;
+  --tracking-label: 0.22em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --hero-title-size: clamp(3.2rem, 12vw, 9.5rem);
+  --hero-title-leading: 0.88;
+  --hero-kicker-size: 0.78rem;
+  --hero-sunburst: radial-gradient(circle at 50% 38%, #F0C868 0%, #E8B23A 42%, transparent 70%);
+  --button-primary-bg: #C1512F;
+  --button-primary-fg: #FBF5E6;
+  --button-primary-hover-bg: #8A3A20;
+  --button-primary-hover-fg: #FBF5E6;
+  --button-ghost-border: #1E4B49;
+  --button-ghost-hover-border: #C1512F;
+  --duotone-teal-shadow: #152F2E;
+  --duotone-teal-light: #F5EAD0;
+  --duotone-terracotta-shadow: #8A3A20;
+  --duotone-terracotta-light: #F0C868;
+}
